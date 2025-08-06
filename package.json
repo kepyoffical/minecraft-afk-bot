@@ -1,0 +1,13 @@
+
+{
+  "name": "keepalivebot",
+  "version": "1.0.0",
+  "description": "Minecraft keep-alive bot",
+  "main": "bot.js",
+  "scripts": {
+    "start": "node bot.js"
+  },
+  "dependencies": {
+    "mineflayer": "^4.15.1"
+  }
+}
